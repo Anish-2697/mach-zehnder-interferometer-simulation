@@ -14,9 +14,9 @@ A beam splitter sends light along two separate paths, and a second beam splitter
 
 Each 50:50 beam splitter has transmission $t = 1/\sqrt{2}$ and reflection $r = i/\sqrt{2}$. With phase difference $\phi = 2\pi\Delta/\lambda$ between the arms:
 
-$$I_A = I_0\left|t\,e^{i\phi}\,r + r\,t\right|^2 = I_0\cos^2(\phi/2)$$
+$$I_A = I_0\left|t e^{i\phi} r + r t\right|^2 = I_0\cos^2(\phi/2)$$
 
-$$I_B = I_0\left|t\,e^{i\phi}\,t + r\,r\right|^2 = I_0\sin^2(\phi/2)$$
+$$I_B = I_0\left|t e^{i\phi} t + r r\right|^2 = I_0\sin^2(\phi/2)$$
 
 All results use $\lambda$ = 633 nm. The two-dimensional patterns show output A.
 
