@@ -52,13 +52,12 @@ A 5 cm cell in one arm is filled from 0 to 1 atm. The refractive index of the ai
 
 ### 4. Hot air
 
-One arm contains a region of hot air, 600 K at the centre and 300 K far away. Hot air has a lower refractive index than cold air, which changes the path difference near the centre. The path difference is modelled as a Gaussian.
+One arm contains a region of hot air, 600 K at the centre and 300 K far away. Hot air has a lower refractive index than cold air, which changes the path difference near the centre. The path difference is modelled as a Gaussian. Both axes are in cm.
 
 | Mirror tilted 0.1 mrad | No tilt |
 |:---:|:---:|
 | <img src="images/hot_air_with_tilt.png" width="380"> | <img src="images/hot_air_no_tilt.png" width="380"> |
 | Straight fringes that bend near the hot air | Rings from the hot air alone |
-
 
 ## Running it
 
