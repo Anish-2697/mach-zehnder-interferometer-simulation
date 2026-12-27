@@ -59,11 +59,6 @@ One arm contains a region of hot air, 600 K at the centre and 300 K far away. Ho
 | <img src="images/hot_air_with_tilt.png" width="380"> | <img src="images/hot_air_no_tilt.png" width="380"> |
 | Straight fringes that bend near the hot air | Rings from the hot air alone |
 
-### 5. Polarisers (in progress)
-
-The last cell sets up polarisers with Jones vectors and checks them against Malus's law. It is groundwork for putting a polariser in each arm.
-
-<img src="images/malus_law.png" width="450">
 
 ## Running it
 
